@@ -11,7 +11,7 @@ const Hero = () => {
       <div className="absolute inset-0">
         <img
           src={heroImage}
-          alt="Naturally dyed handcrafted fabrics by Niraé"
+          alt="Nirae Designs natural dye clothing and handcrafted fabrics"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-earth/95 via-earth/85 to-earth/50" />
@@ -58,7 +58,7 @@ const Hero = () => {
             transition={{ duration: 0.8 }}
             className="h-0.5 bg-gradient-to-r from-terracotta to-ochre mb-10"
           />
-          
+
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -67,16 +67,18 @@ const Hero = () => {
           >
             Natural Dye · Handmade Craft · Slow Creation
           </motion.p>
-          
+
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
             className="heading-hero text-cream mb-8"
           >
-            Welcome to
+            Nirae Designs
             <br />
-            <span className="italic bg-gradient-to-r from-terracotta-light to-ochre bg-clip-text text-transparent">Niraé</span>
+            <span className="italic bg-gradient-to-r from-terracotta-light to-ochre bg-clip-text text-transparent">
+              Natural Dye Clothing
+            </span>
           </motion.h1>
 
           <motion.p
@@ -85,8 +87,9 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.5 }}
             className="text-elegant text-cream/85 mb-6 max-w-lg"
           >
-            Where natural dye, handmade craft, and slow creation come together. 
-            Every piece is made with care, coloured by plants, and shaped by human hands.
+            Nirae Designs creates natural dye clothing using traditional techniques,
+            handmade craftsmanship, and sustainable slow fashion practices.
+            Every piece is coloured by plants and shaped by human hands.
           </motion.p>
 
           <motion.p
