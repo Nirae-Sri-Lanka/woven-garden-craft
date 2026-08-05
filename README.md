@@ -1,73 +1,38 @@
-# Welcome to your Lovable project
+# Botanical Cloth Alchemy
 
-## Project info
+follow this links...
+https://thebotanicalproject.gr/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRzdgOlWjNleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaeEoDknKdzPNcf-0-Rd5VR11MeqEtk1KRgLBdkVPB9OzXGPWHdxtgpNSuwtqQ_aem_sZ5Uf1SX3ZhyN95S5xT8lg
+https://iritdulman.com/the-10-most-popular-plants-for-eco-printing/?fbclid=PAVERTVgOlXLxleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAae-Zyb-wzN8If-6q4Bhr30dn9FSvihkJ9lT0r7OZw_MnLbOV4QmBaQiO2GDQg_aem_iQQGyGn1Sn_6RN_TuDTHnA
+https://beebowen.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRzdgOlXdRleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAadGyasCgI15shYroWhwixdjBm8BgmNQ9H7SgvB8d1cnOZ-_yRS1XhkrcKProg_aem_J8e-4n93tC83dxT1FijGsw
+https://www.botanicalprintalchemie.com/online-course-eco-printing-technique-with-flowers-and-plants-2?fbclid=PAVERTVgOlXhtleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAadGzJB5K8WVNOWPmS6941ppiP2yiuQaLPYDGRCQIwjz4jZz5CvPo0zEWnOSfQ_aem_CmxTfr9e_4KQO352cT-8Hg
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Make a very unique website for my handmade clothings..
 
-## How can I edit this code?
+I want something unique, simple, but which as more detials about what I do..
 
-There are several ways of editing your application.
+(I want to show how I do the full handmade clothigns, from coloring, sewing, different color outcomes etc...)
 
-**Use Lovable**
+I would like to have several pages,, This is not a blog, simple website as I gave examples above,
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+This project was built with [Lovable](https://lovable.dev).
 
-Changes made via Lovable will be committed automatically to this repo.
+**Live app**: https://woven-garden-craft.lovable.app
 
-**Use your preferred IDE**
+## Build with Lovable
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/d69acc37-5ab0-4f54-96af-f289f6d9d8e4).
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
-Follow these steps:
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
